@@ -8,7 +8,7 @@
 
 Production-ready remediation scripts, Terraform/OpenTofu modules, and operational playbooks for real-world Cloud, DevOps, and Sysadmin problems.
 
-Every solution in this repository starts from an actual operational pain point, either surfaced from technical communities or submitted directly via [fubanx.com](https://fubanx.com), and is generated, statically audited, and manually reviewed before being merged.
+Every solution in this repository starts from an actual operational pain point, either surfaced from technical communities or submitted directly via [sre.fubanx.com](https://sre.fubanx.com), and is generated, statically audited, and manually reviewed before being merged.
 
 ---
 
@@ -55,11 +55,11 @@ Want to see how the engine works under the hood? Check out the main repository: 
 
 ## Have an Operational Pain Point?
 
-If you are dealing with a repetitive Cloud, Kubernetes, or Sysadmin issue that deserves a clean automation script, you can submit it directly at **[fubanx.com](https://fubanx.com)**.
+If you are dealing with a repetitive Cloud, Kubernetes, or Sysadmin issue that deserves a clean automation script, you can submit it directly at **[sre.fubanx.com](https://sre.fubanx.com)**.
 
 ---
 
 ## Author
 
 **Adrián Tamargo**  
-[GitHub](https://github.com/AdrianStudio) · [LinkedIn](https://www.linkedin.com/in/adrian-tamargo/) · [fubanx.com](https://fubanx.com)
+[GitHub](https://github.com/AdrianStudio) · [LinkedIn](https://www.linkedin.com/in/adrian-tamargo/) · [sre.fubanx.com](https://sre.fubanx.com)
